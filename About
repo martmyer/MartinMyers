@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Martin Myers Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: #333;
+      background-color: #f9f9f9;
+    }
+    h2 {
+      color: #2c3e50;
+      border-bottom: 2px solid #2c3e50;
+      padding-bottom: 6px;
+    }
+    ul {
+      list-style-type: disc;
+      margin-left: 20px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+  </style>
+</head>
+<body>
+  <section>
+    <h2>Who I Am</h2>
+    <p>Hi, I'm Martin — a motivated and detail-oriented professional passionate about technology, design, and solving problems through creative solutions. I am a Customer Service Representative at Group1001. Bringing a unique blend of technical knowledge and customer service experience.</p>
+    <p>Originally from Indianapolis, Indiana, I hold a Bachelor of Science in Informatics with a concentration in Human-Centered Computing from Indiana University. My academic background and professional experience have equipped me with a strong foundation in technology, client support, and human resources.</p>
+    <p>I have contributed to diverse organizations, including providing technical and product support at Group1001 and overseeing recruitment and HR operations at the Applied Behavior Center for Autism. These roles have allowed me to blend technical expertise with a commitment to exceptional service, driving meaningful and people-focused solutions.</p>
+    <p>Beyond my professional endeavors, I am deeply engaged in community service. I actively participate in environmental cleanups and volunteer construction projects, including initiatives through Keep Indianapolis Beautiful and other workplace-sponsored programs. I am passionate about using my skills to make a positive impact—both in the workplace and in the community.</p>
+  </section>
+
+  <section>
+    <h2>Skills &amp; Strengths</h2>
+    <ul>
+      <li>Front-end development (HTML, CSS, JavaScript)</li>
+      <li>Responsive design &amp; accessibility</li>
+      <li>Project management and teamwork</li>
+      <li>Problem-solving &amp; creative thinking</li>
+    </ul>
+  </section>
+</body>
+</html>
